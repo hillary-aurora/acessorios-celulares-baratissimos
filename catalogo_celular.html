@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acessórios para Celulares - Catálogo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background: #222;
+      padding: 0.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 1rem;
+    }
+    .card-body h3 {
+      font-size: 1rem;
+      margin: 0 0 0.5rem;
+    }
+    .price {
+      color: #28a745;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: #ff5722;
+      color: #fff;
+      padding: 0.6rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #e64a19;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #111;
+      color: #fff;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Acessórios para Celulares</h1>
+    <p>Catálogo com os mais vendidos da Shopee</p>
+  </header>
+
+  <nav>
+    <a href="#capinhas">Capinhas</a>
+    <a href="#peliculas">Películas</a>
+    <a href="#cabos">Cabos</a>
+    <a href="#suportes">Suportes</a>
+    <a href="#fones">Fones</a>
+  </nav>
+
+  <section class="container" id="capinhas">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Capinha Anti-Impacto">
+      <div class="card-body">
+        <h3>Capinha Anti-Impacto Transparente</h3>
+        <p class="price">R$ 25,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Capinha com Glitter">
+      <div class="card-body">
+        <h3>Capinha com Glitter Brilhante</h3>
+        <p class="price">R$ 29,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="peliculas">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Película 9H">
+      <div class="card-body">
+        <h3>Película de Vidro Temperado 9H</h3>
+        <p class="price">R$ 19,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Película Privacidade">
+      <div class="card-body">
+        <h3>Película de Privacidade Anti-Espião</h3>
+        <p class="price">R$ 24,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="cabos">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Cabo USB-C">
+      <div class="card-body">
+        <h3>Cabo USB-C Reforçado 1,5m</h3>
+        <p class="price">R$ 22,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Carregador Turbo">
+      <div class="card-body">
+        <h3>Carregador Turbo 20W</h3>
+        <p class="price">R$ 39,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="suportes">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Suporte Carro">
+      <div class="card-body">
+        <h3>Suporte Magnético para Carro</h3>
+        <p class="price">R$ 27,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Suporte de Mesa">
+      <div class="card-body">
+        <h3>Suporte de Mesa Ajustável</h3>
+        <p class="price">R$ 34,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="fones">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Fone Bluetooth">
+      <div class="card-body">
+        <h3>Fone Bluetooth Esportivo</h3>
+        <p class="price">R$ 59,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180" alt="Case AirPods">
+      <div class="card-body">
+        <h3>Case Protetora para AirPods</h3>
+        <p class="price">R$ 19,90</p>
+        <a class="btn" href="#" target="_blank">Ver na Shopee</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 - Catálogo de Acessórios para Celulares | Afiliado Shopee</p>
+  </footer>
+</body>
+</html>
